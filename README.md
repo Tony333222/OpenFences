@@ -4,8 +4,8 @@
 
 # OpenFences
 
-此为原作者版本，未变动
-本项目修改版：https://github.com/Tony333222/OpenFences-mod
+- 此为原作者版本，未变动
+- 本项目修改版：https://github.com/Tony333222/OpenFences-mod
 
 **Native, open-source desktop icon organizer for Windows 10 and 11.**<br>
 Group your desktop into translucent Fluent fences that roll up, scroll, snap together and stay out of your way.
