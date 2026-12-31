@@ -4,6 +4,9 @@
 
 # OpenFences
 
+# 此为原作者版本，未变动
+# 本项目修改版：https://github.com/Tony333222/OpenFences-mod
+
 **开源、原生的 Windows 10 / 11 桌面图标整理工具。**<br>
 把桌面图标收进半透明的 Fluent 风格栅栏（fence）：可卷起、可滚动、可吸附排列，平时不打扰你。
 
